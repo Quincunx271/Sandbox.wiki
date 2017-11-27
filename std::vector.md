@@ -2,16 +2,16 @@ Duplicating http://en.cppreference.com/w/cpp/container/vector
 
 ----
 
-<small>Defined in header `<vector>`</small>
+<sup>Defined in header `<vector>`</sup>
 
-<small id="a1">[(1)](#f1)</small>
+<a id="a1" href="#f1">(1)</a>
 ```cpp
 template<
     class T,
     class Allocator = std::allocator<T>    
 > class vector;
 ```
-<small id="a2">[(2)](#f2)</small>
+<a id="a2" href="#f2">(2)</a>
 ```cpp
 namespace pmr {
     template <class T>
@@ -19,8 +19,8 @@ namespace pmr {
 }
 ```
 
-1. <small id="f1">`std::vector` is a sequence container that encapsulates dynamic size arrays.</small> [↩](#a1)
-2. <small id="f2">`std::pmr::vector` is an alias template that uses a polymorphic allocator</small> [↩](#a2)
+1. <a id="f1">`std::vector` is a sequence container that encapsulates dynamic size arrays.</a> [↩](#a1)
+2. <a id="f2">`std::pmr::vector` is an alias template that uses a polymorphic allocator</a> [↩](#a2)
 
 ... (extra information, easy to format text) ...
 
